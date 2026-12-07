@@ -1,0 +1,20 @@
+{
+  "name": "pytest_unordered",
+  "package": "pytest-unordered",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_unordered — مكتبة pytest_unordered للغة APL للغة APL",
+  "description": "مكتبة pytest_unordered للغة APL. كلمات عربية للغة APL تلف حزمة pytest_unordered.",
+  "entry": "pytest_unordered_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-unordered"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_unordered"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_unordered"
+}
